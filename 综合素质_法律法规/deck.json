@@ -1,0 +1,548 @@
+{
+    "__type__": "Deck",
+    "children": [],
+    "crowdanki_uuid": "ac606988-8676-11f0-a8ff-005056c00008",
+    "deck_config_uuid": "ac608056-8676-11f0-a423-005056c00008",
+    "deck_configurations": [
+        {
+            "__type__": "DeckConfig",
+            "answerAction": 0,
+            "autoplay": true,
+            "buryInterdayLearning": false,
+            "crowdanki_uuid": "ac608056-8676-11f0-a423-005056c00008",
+            "desiredRetention": 0.9,
+            "dyn": false,
+            "easyDaysPercentages": [
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0,
+                1.0
+            ],
+            "fsrsParams5": [],
+            "fsrsParams6": [],
+            "fsrsWeights": [],
+            "ignoreRevlogsBeforeDate": "1970-01-01",
+            "interdayLearningMix": 0,
+            "lapse": {
+                "delays": [
+                    10.0
+                ],
+                "leechAction": 1,
+                "leechFails": 8,
+                "minInt": 1,
+                "mult": 0.0
+            },
+            "maxTaken": 60,
+            "name": "Default",
+            "new": {
+                "bury": false,
+                "delays": [
+                    1.0,
+                    10.0
+                ],
+                "initialFactor": 2500,
+                "ints": [
+                    1,
+                    4,
+                    0
+                ],
+                "order": 1,
+                "perDay": 20
+            },
+            "newGatherPriority": 0,
+            "newMix": 0,
+            "newPerDayMinimum": 0,
+            "newSortOrder": 0,
+            "questionAction": 0,
+            "replayq": true,
+            "rev": {
+                "bury": false,
+                "ease4": 1.3,
+                "hardFactor": 1.2,
+                "ivlFct": 1.0,
+                "maxIvl": 36500,
+                "perDay": 20
+            },
+            "reviewOrder": 0,
+            "secondsToShowAnswer": 0.0,
+            "secondsToShowQuestion": 0.0,
+            "sm2Retention": 0.9,
+            "stopTimerOnAnswer": false,
+            "timer": 0,
+            "waitForAudio": true,
+            "weightSearch": ""
+        }
+    ],
+    "desc": "",
+    "dyn": 0,
+    "extendNew": 0,
+    "extendRev": 0,
+    "media_files": [],
+    "name": "综合素质_mine",
+    "newLimit": null,
+    "newLimitToday": null,
+    "note_models": [
+        {
+            "__type__": "NoteModel",
+            "crowdanki_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "css": ".card {\n    font-family: arial;\n    font-size: 20px;\n    text-align: center;\n    color: black;\n    background-color: white;\n}\n",
+            "flds": [
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": -4913605960202071616,
+                    "name": "Front",
+                    "ord": 0,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                },
+                {
+                    "collapsed": false,
+                    "description": "",
+                    "excludeFromSearch": false,
+                    "font": "Arial",
+                    "id": 1207707839961592288,
+                    "name": "Back",
+                    "ord": 1,
+                    "plainText": false,
+                    "preventDeletion": false,
+                    "rtl": false,
+                    "size": 20,
+                    "sticky": false,
+                    "tag": null
+                }
+            ],
+            "latexPost": "\\end{document}",
+            "latexPre": "\\documentclass[12pt]{article}\n\\special{papersize=3in,5in}\n\\usepackage[utf8]{inputenc}\n\\usepackage{amssymb,amsmath}\n\\pagestyle{empty}\n\\setlength{\\parindent}{0in}\n\\begin{document}\n",
+            "latexsvg": false,
+            "name": "Basic",
+            "originalStockKind": 1,
+            "req": [
+                [
+                    0,
+                    "any",
+                    [
+                        0
+                    ]
+                ]
+            ],
+            "sortf": 0,
+            "tmpls": [
+                {
+                    "afmt": "{{FrontSide}}\n\n<hr id=answer>\n\n{{Back}}",
+                    "bafmt": "",
+                    "bfont": "",
+                    "bqfmt": "",
+                    "bsize": 0,
+                    "did": null,
+                    "id": -8980847708151083075,
+                    "name": "Card 1",
+                    "ord": 0,
+                    "qfmt": "{{Front}}"
+                }
+            ],
+            "type": 0
+        }
+    ],
+    "notes": [
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定的教育地位是什么？(第四条)",
+                "教育是社会主义现代化建设的基础，国家保障教育事业优先发展。全社会应当关心和支持教育事业的发展。全社会应当尊重教师。"
+            ],
+            "guid": "gemini-rev-1",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定的教育方针是什么？(第五条)",
+                "教育必须为社会主义现代化建设服务，必须与生产劳动相结合，培养德、智、体等方面全面发展的社会主义事业的建设者和接班人。"
+            ],
+            "guid": "gemini-rev-2",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定的公民受教育权是什么？(第九条)",
+                "中华人民共和国公民有受教育的权利和义务。公民不分民族、种族、性别、职业、财产状况、宗教信仰等，依法享有平等的受教育机会。"
+            ],
+            "guid": "gemini-rev-3",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》对义务教育有何规定？(第十八条)",
+                "国家实行九年制义务教育制度。各级人民政府采取各种措施保障适龄儿童、少年就学。适龄儿童、少年父母或者其他监护人以及有关社会组织和个人有义务使适龄儿童、少年接受并完成规定年限的义务教育。"
+            ],
+            "guid": "gemini-rev-4",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定学校有哪些权利？(第二十八条)",
+                "<ol><li>按照章程自主管理；</li><li>组织实施教育教学活动；</li><li>招收学生或者其他受教育者；</li><li>对受教育者进行学籍管理，实施奖励或者处分；</li><li>对受教育者颁发相应的学业证书；</li><li>聘任教师及其他职工，实施奖励或者处分；</li><li>管理、使用本单位的设施和经费；</li><li>拒绝任何组织和个人对教育教学活动的非法干涉；</li><li>法律、法规规定的其他权利。</li></ol>"
+            ],
+            "guid": "gemini-rev-5",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定学校有哪些义务？(第二十九条)",
+                "<ol><li>遵守法律、法规；</li><li>贯彻国家的教育方针，执行国家教育教学标准，保证教育教学质量；</li><li>维护受教育者、教师及其他职工的合法权益；</li><li>以适当方式为受教育者及其监护人了解受教育者的学业成绩及其他有关情况提供便利；</li><li>遵照国家有关规定收取费用并公开收费项目；</li><li>依法接受监督。</li></ol>"
+            ],
+            "guid": "gemini-rev-6",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定受教育者有哪些权利？(第四十二条)",
+                "<ol><li>参加教育教学计划安排的各种活动，使用教育教学设施、设备、图书资料；</li><li>按照国家有关规定获得奖学金、贷学金、助学金；</li><li>在学业成绩和品行上获得公正评价，完成规定的学业后获得相应的学业证书、学位证书；</li><li>对学校给予的处分不服向有关部门提出申诉，对学校、教师侵犯其人身权、财产权等合法权益，提出申诉或者依法提起诉讼；</li><li>法律、法规规定的其他权利。</li></ol>"
+            ],
+            "guid": "gemini-rev-7",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定受教育者有哪些义务？(第四十三条)",
+                "<ol><li>遵守法律、法规；</li><li>遵守学生行为规范，尊敬师长，养成良好的思想品德和行为习惯；</li><li>努力学习，完成规定的学习任务；</li><li>遵守所在学校或者其他教育机构的管理制度。</li></ol>"
+            ],
+            "guid": "gemini-rev-8",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定的教育内容是什么？(第六条)",
+                "国家在受教育者中进行爱国主义、集体主义、社会主义的教育，进行理想、道德、纪律、法制、国防和民族团结的教育。"
+            ],
+            "guid": "gemini-rev-9",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》如何规定教育与宗教的关系？(第八条)",
+                "教育活动必须符合国家和社会公共利益。国家实行教育与宗教相分离。任何组织和个人不得利用宗教进行妨碍国家教育制度的活动。"
+            ],
+            "guid": "gemini-rev-10",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》对教学语言有何规定？(第十二条)",
+                "汉语言文字为学校及其他教育机构的基本教学语言文字。少数民族学生为主的学校及其他教育机构，可以使用本民族或者当地民族通用的语言文字进行教学。学校及其他教育机构进行教学，应当推广使用通用的普通话和规范字。"
+            ],
+            "guid": "gemini-rev-11",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》对学校举办者有何规定？(第二十五条)",
+                "国家制定教育发展规划，并举办学校及其他教育机构。国家鼓励企业事业组织、社会团体、其他社会组织及公民个人依法举办学校及其他教育机构。任何组织和个人不得以营利为目的举办学校及其他教育机构。"
+            ],
+            "guid": "gemini-rev-12",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "设立学校需具备哪些基本条件？(第二十六条)",
+                "<ol><li>有组织机构和章程；</li><li>有合格的教师；</li><li>有符合规定标准的教学场所及设施、设备等；</li><li>有必备的办学资金和稳定的经费来源。</li></ol>"
+            ],
+            "guid": "gemini-rev-13",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》如何定义教师的法律地位？(第三十二条)",
+                "教师享有法律规定的权利，履行法律规定的义务，忠诚于人民的教育事业。"
+            ],
+            "guid": "gemini-rev-14",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》如何保障女性平等受教育权？(第三十六条)",
+                "受教育者在入学、升学、就业等方面依法享有平等权利。学校和有关行政部门应当按照国家有关规定，保障女子在入学、升学、就业、授予学位、派出留学等方面享有同男子平等的权利。"
+            ],
+            "guid": "gemini-rev-15",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "不按预算核拨教育经费，有何处罚？(第七十一条)",
+                "由同级政府限期核拨；情节严重的，对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-1",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "挪用、克扣教育经费，有何处罚？(第七十一条)",
+                "责令限期归还，对直接负责人给予行政处分；构成犯罪的，追究刑事责任。"
+            ],
+            "guid": "gemini-punish-2",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "扰乱学校秩序或破坏学校财产，有何处罚？(第七十二条)",
+                "由公安机关给予治安管理处罚；构成犯罪的，追究刑事责任。"
+            ],
+            "guid": "gemini-punish-3",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "侵占学校财产，有何法律责任？(第七十二条)",
+                "依法承担民事责任。"
+            ],
+            "guid": "gemini-punish-4",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "校舍有危险不采取措施致严重后果，有何处罚？(第七十三条)",
+                "对直接负责人追究刑事责任。"
+            ],
+            "guid": "gemini-punish-5",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "政府违规向学校收费，有何处罚？(第七十四条)",
+                "责令退还所收费用；对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-6",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "违规举办学校，有何处罚？(第七十五条)",
+                "由教育行政部门予以撤销；没收违法所得；对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-7",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "违规招生，有何处罚？(第七十六条)",
+                "责令退回学员，退还费用；对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-8",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "招生工作中徇私舞弊，有何处罚？(第七十七条)",
+                "责令退回招收的人员；对直接负责人给予行政处分；构成犯罪的，追究刑事责任。"
+            ],
+            "guid": "gemini-punish-9",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "学校违规收费，有何处罚？(第七十八条)",
+                "教育行政部门责令退还费用；对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-10",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "考生在国家教育考试中作弊，有何后果？(第七十九条)",
+                "由教育行政部门宣布考试无效。"
+            ],
+            "guid": "gemini-punish-11",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "非法举办国家教育考试，有何处罚？(第七十九条)",
+                "宣布考试无效；没收违法所得；对直接负责人给予行政处分。"
+            ],
+            "guid": "gemini-punish-12",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "违规颁发学历、学位证书，有何处罚？(第八十条)",
+                "宣布证书无效，责令收回或没收；没收违法所得；情节严重的，取消颁发资格。"
+            ],
+            "guid": "gemini-punish-13",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "侵犯师生、学校合法权益造成损失，有何法律责任？(第八十一条)",
+                "依法承担民事责任。"
+            ],
+            "guid": "gemini-punish-14",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "《教育法》规定从业人员有何权利和义务？(第四十条)",
+                "从业人员有依法接受职业培训和继续教育的权利和义务。"
+            ],
+            "guid": "gemini-add-1",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "权利与义务"
+            ]
+        },
+        {
+            "__type__": "Note",
+            "fields": [
+                "组织国家教育考试作弊的负责人，有何处罚？(第七十九条)",
+                "依法给予行政处分。"
+            ],
+            "guid": "gemini-add-2",
+            "note_model_uuid": "ac610c64-8676-11f0-a309-005056c00008",
+            "tags": [
+                "教育法",
+                "法律责任"
+            ]
+        }
+    ],
+    "reviewLimit": null,
+    "reviewLimitToday": null
+}
